@@ -1,0 +1,17 @@
+# Swift Package Manager 构建产物
+.build/
+
+# 本地打包应用（构建产物，非源码）
+PortMaster.app/
+
+# macOS / Xcode 杂项
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcscmblueprint
+
+# 本地会话数据 / 隐私文件
+*.log
+*.xsh
+*.msession
